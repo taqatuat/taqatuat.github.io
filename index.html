@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تقاطعات سعودية</title>
+<meta name="claude:search" content="موقع لعبة الجوال «تقاطعات سعودية»، لعبة كلمات متقاطعة عربية عن تاريخ المملكة وتراثها وفنونها وشعرها وأعلامها ورياضتها وطبيعتها. الصفحة تعرض شبكة كلمات متقاطعة مرسومة وتصنيفات اللعبة وطريقة اللعب، مع روابط سياسة الخصوصية والدعم. تشبه صفحات تعريف التطبيقات.">
+<meta name="description" content="تقاطعات سعودية: لعبة كلمات متقاطعة عربية عن تاريخ المملكة العربية السعودية وتراثها وفنونها وشعرها ورياضتها وطبيعتها.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="index.html"><i><b></b><b></b><b></b><b></b></i>تقاطعات سعودية</a>
+  <div class="links"><a href="index.html" aria-current="page">الرئيسية</a><a href="privacy.html">الخصوصية</a><a href="support.html">الدعم</a></div>
+</div></nav>
+
+<style>
+.hero{background:var(--green);color:#fff;padding:36px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,56px);line-height:1.08;margin:0 0 14px;font-weight:800}
+.hero p{font-size:19px;margin:0 0 24px;color:#E7F2EC;max-width:34em}
+.soon{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#2A2620;font-weight:700;padding:13px 22px;border-radius:14px;font-size:17px}
+.soon small{font-weight:500;opacity:.9}
+.board{background:#0a4a31;border-radius:22px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.clue{background:var(--blue);border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:15px}
+.clue b{display:block;color:#F3E3C2;font-size:13px;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;direction:rtl}
+.grid span{aspect-ratio:1;border-radius:6px;display:grid;place-items:center;font-weight:800;font-size:clamp(14px,2.6vw,24px);color:#1E2A24;background:#fff;position:relative}
+.grid span.x{background:transparent}
+.grid span.hl{background:#E6E0F4}
+.grid span.sel{background:var(--lav);color:#fff}
+.grid span sup{position:absolute;top:2px;right:5px;font-size:10px;color:#6B7A70;font-weight:700}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.board{max-width:440px}}
+</style>
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>تقاطعات سعودية</h1>
+    <p>كلمات متقاطعة بالعربي عن تاريخ المملكة وتراثها وفنونها وشعرها وأعلامها ورياضتها وطبيعتها. كل كلمة لها مصدر موثوق، وبعد كل شبكة تحلّها تتعرف على معلومة جديدة عن وطنك.</p>
+    <span class="soon">قريبًا على متجر App Store <small>· آيفون</small></span>
+  </div>
+  <div class="board" aria-label="مثال لشبكة من اللعبة">
+    <div class="clue"><b>1 أفقي · 7 خانات · تاريخ</b>عاصمة الدولة السعودية الأولى</div>
+    <div class="grid" id="g"></div>
+  </div>
+</div></header>
+
+<style>
+.sec{padding:56px 0}
+.sec h2{font-size:clamp(28px,4vw,38px);line-height:1.15;margin:0 0 10px}
+.sec .lead{color:var(--muted);margin:0 0 26px;max-width:40em}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.cat strong{display:block;font-size:19px;color:var(--gold);margin-bottom:2px}
+.cat span{color:var(--muted);font-size:15px}
+</style>
+<section class="sec"><div class="wrap">
+  <h2>ثمانية أبواب للمعرفة السعودية</h2>
+  <p class="lead">تتوزع الأسئلة على تصنيفات متوازنة، ومن كل مناطق المملكة، حتى لا يطغى موضوع أو اسم واحد.</p>
+  <div class="cats" id="cats"></div>
+</div></section>
+
+<style>
+.how{background:var(--card);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px}
+.step b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--green);color:#fff;font-size:19px;margin-bottom:8px}
+.step h3{margin:0 0 4px;font-size:19px}
+.step p{margin:0;color:var(--muted)}
+.rules{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
+.rules span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;background:var(--bg)}
+</style>
+<section class="sec how"><div class="wrap">
+  <h2>طريقة اللعب</h2>
+  <p class="lead">ثلاثة مستويات تتدرج من السهل إلى الصعب، وكل مستوى يُفتح بعد حل عدد من شبكات المستوى الذي قبله.</p>
+  <div class="steps">
+    <div class="step"><b>١</b><h3>اختر الخانة</h3><p>اضغط على الخانة لتكتب، واضغطها مرة ثانية لتبديل الاتجاه بين الأفقي والعمودي.</p></div>
+    <div class="step"><b>٢</b><h3>اقرأ التلميح</h3><p>التلميح يظهر أعلى الشبكة، ومعه عدد الخانات والتصنيف.</p></div>
+    <div class="step"><b>٣</b><h3>استعن بالتلميحات</h3><p>تلميحان مجانيان في كل شبكة، وبعدها تلميح مقابل مشاهدة إعلان قصير أو من رصيدك.</p></div>
+  </div>
+  <div class="rules" aria-label="قواعد الحروف">
+    <span>أ إ آ ← ا</span><span>ى ← ا</span><span>ة ← ه</span><span>ؤ ← و</span><span>ئ ← ي</span><span>ء حرف مستقل</span><span>بلا تشكيل</span>
+  </div>
+</div></section>
+
+<style>
+.trust .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.src{display:flex;flex-wrap:wrap;gap:10px}
+.src span{background:var(--card);border:1px solid var(--line);padding:8px 14px;border-radius:10px;font-size:15px}
+@media(max-width:820px){.trust .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec trust"><div class="wrap">
+  <div>
+    <h2>معلومة موثّقة في كل خانة</h2>
+    <p class="lead" style="margin:0">كل كلمة في اللعبة مأخوذة من مصدر موثوق ويُراجعها مدقق قبل إضافتها، وتظهر المصادر للاعب بعد حل الشبكة.</p>
+  </div>
+  <div class="src"><span>اليونسكو</span><span>سعوديبيديا</span><span>دارة الملك عبدالعزيز</span><span>الهيئة العامة للإحصاء</span><span>صحف سعودية معروفة</span></div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 تقاطعات سعودية</span>
+  <span><a href="privacy.html">سياسة الخصوصية</a><a href="support.html">الدعم</a></span>
+</div></footer>
+
+<script>
+{
+  const cats=[["تاريخ","الدولة السعودية الأولى والثانية والتوحيد"],["أماكن وآثار","مواقع التراث العالمي والمدن والواحات"],["تراث وعادات","القهوة والمجلس والحرف والفنون الأدائية"],["فنون وطرب","فنانو المملكة من كل الأجيال والمناطق"],["شعر وأدب","الشعر الفصيح والنبطي والرواية"],["أعلام","رواد ورائدات من العلوم والفضاء والمجتمع"],["رياضة","كرة القدم والأولمبياد والفروسية والرياضات الحديثة"],["طبيعة","الكائنات والنباتات السعودية من البر والبحر"]];
+  document.getElementById('cats').innerHTML=cats.map(([t,d])=>`<div class="cat"><strong>${t}</strong><span>${d}</span></div>`).join('');
+  // شبكة توضيحية: الدرعيه أفقيًا، والطايف ودايم وعسير عموديًا
+  const rows=["الدرعيه","ل#ا#س##","ط#ي#ي##","ا#م#ر##","ي######","ف######"];
+  const nums={"0,0":1,"0,2":2,"0,4":3};
+  const g=document.getElementById('g');
+  g.innerHTML=rows.map((r,ri)=>[...r].map((ch,ci)=>{
+    if(ch==='#')return '<span class="x"></span>';
+    const n=nums[ri+','+ci];const cls=ri===0?(ci===0?'sel':'hl'):'';
+    const show=ri===0&&ci<4?ch:(ri>0&&ci===2?ch:'');
+    return `<span class="${cls}">${n?`<sup>${n}</sup>`:''}${show}</span>`;
+  }).join('')).join('');
+}
+</script>
+</body>
+</html>
