@@ -8,9 +8,7 @@ a{color:inherit}
 nav{background:var(--green);color:#fff}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
 nav .brand{font-weight:800;font-size:21px;text-decoration:none;display:flex;align-items:center;gap:10px}
-nav .brand i{display:inline-grid;grid-template-columns:repeat(2,11px);gap:2px}
-nav .brand i b{width:11px;height:11px;background:#fff;border-radius:2px}
-nav .brand i b:nth-child(2){background:var(--gold)}nav .brand i b:nth-child(3){background:var(--lav)}
+nav .brand img{width:34px;height:34px;border-radius:8px;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.3)}
 nav .links{display:flex;gap:18px;font-size:16px}
 nav .links a{text-decoration:none;opacity:.9;padding:10px 0}
 nav .links a:hover,nav .links a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
