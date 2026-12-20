@@ -1,4 +1,1 @@
-# app-ads.txt — تقاطعات سعودية
-# يُضاف هنا سطر AdMob بعد إنشاء الحساب، بالشكل:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-# هذا الملف يجب أن يكون في جذر نطاق الموقع (مثال: https://example.com/app-ads.txt)
+google.com, pub-2266055735799080, DIRECT, f08c47fec0942fa0
